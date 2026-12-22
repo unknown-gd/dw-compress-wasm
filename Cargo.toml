@@ -1,0 +1,22 @@
+[package]
+name = "compress"
+version = "0.1.0"
+edition = "2021"
+publish = false
+license = "MIT"
+description = "Compression worklet (DEFLATE, LZ4, LZMA, LZW) for Garry's Mod's Chromium 86 WebAssembly"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+zlib-rs = "=0.6.10"
+oxiarc-lz4 = "=0.4.2"
+lz4_flex = { version = "=0.14.2", default-features = false, features = ["safe-decode", "checked-decode"] }
+lzma-rust2 = { version = "=0.27.0", default-features = false, features = ["std", "encoder"] }
+
+[profile.release]
+opt-level = "s"
+lto = true
+panic = "abort"
+strip = true

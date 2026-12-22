@@ -1,0 +1,9 @@
+{
+  "name": "wasm-compress",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "scripts/build.sh",
+    "test": "scripts/build.sh && node --test \"test/*.test.mjs\""
+  }
+}
