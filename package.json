@@ -1,5 +1,5 @@
 {
-  "name": "wasm-compress",
+  "name": "dw-compress-wasm",
   "private": true,
   "type": "module",
   "scripts": {
